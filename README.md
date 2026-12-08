@@ -107,9 +107,9 @@ The pipeline is split into clean, modular Python modules:
 
 By training on 2 years of historical daily records ($731$ days) from the Open-Meteo archive API, the model achieves highly robust predictive capabilities:
 
-* **Accuracy:** **`85.71%`**
-* **F1 Score:** **`0.6557`** (Highly reliable class identification)
-* **ROC-AUC:** **`0.9105`** (Outstanding classification boundary separation)
+* **Accuracy:** **`89.80%`**
+* **F1 Score:** **`0.7761`** (Highly reliable class identification)
+* **ROC-AUC:** **`0.9140`** (Outstanding classification boundary separation)
 
 ---
 
